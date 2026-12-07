@@ -2,7 +2,7 @@
   "name": "marimo_lens",
   "package": "marimo-lens",
   "version": "1.0.0",
-  "title": "مكتبة marimo_lens — مكتبة marimo_lens للغة APL للغة APL",
+  "title": "مكتبة marimo_lens للغة APL",
   "description": "مكتبة marimo_lens للغة APL. كلمات عربية للغة APL تلف حزمة marimo_lens.",
   "entry": "marimo_lens_funcs.py",
   "license": "PSF-2.0",
