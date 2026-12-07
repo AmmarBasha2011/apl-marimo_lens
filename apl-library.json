@@ -1,0 +1,20 @@
+{
+  "name": "marimo_lens",
+  "package": "marimo-lens",
+  "version": "1.0.0",
+  "title": "مكتبة marimo_lens — مكتبة marimo_lens للغة APL للغة APL",
+  "description": "مكتبة marimo_lens للغة APL. كلمات عربية للغة APL تلف حزمة marimo_lens.",
+  "entry": "marimo_lens_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "marimo-lens"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "marimo_lens"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-marimo_lens"
+}
